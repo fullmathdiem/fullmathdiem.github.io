@@ -136,15 +136,16 @@ h2 { font-size: clamp(30px, 7.5vw, 44px); line-height: 1.25; letter-spacing: -0.
 .card p:last-child { color: var(--charcoal); }
 
 /* Books */
-.books { display: grid; gap: 14px; margin-top: 32px; }
-.book {
-  position: relative; border-radius: 14px 18px 18px 14px; padding: 26px 24px 26px 34px;
-  background: var(--mist); overflow: hidden;
-}
-.book::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 10px; background: var(--sage); }
-.book__type { font-size: 15px; font-weight: 700; color: var(--sage-deep); }
-.book__name { font-size: 28px; font-weight: 800; letter-spacing: .04em; color: var(--ink); line-height: 1.3; margin-top: 4px; }
-.book__name--ko { letter-spacing: -0.02em; }
+.books { display: grid; gap: 20px; margin-top: 32px; }
+.book { border-radius: var(--radius); background: var(--mist); overflow: hidden; display: flex; flex-direction: column; }
+.book__cover { aspect-ratio: 900 / 991; background: var(--mist); }
+.book__cover img { width: 100%; height: 100%; object-fit: contain; }
+.book__body { padding: 4px 24px 28px; border-top: 4px solid var(--sage); background: #fff; margin: 0 12px 12px; border-radius: 0 0 12px 12px; padding-top: 22px; flex: 1; }
+.book__type { font-size: 14px; font-weight: 700; color: var(--sage-deep); letter-spacing: .02em; }
+.book__name { font-size: 24px; font-weight: 800; color: var(--ink); line-height: 1.3; letter-spacing: -0.02em; margin: 4px 0 12px; }
+.book__name span { letter-spacing: .02em; }
+.book__body p:not(.book__type) { font-size: 16px; line-height: 1.7; }
+.book__motto { margin-top: 10px; font-weight: 700; color: var(--sage-deep); }
 
 /* Facts */
 .facts { display: grid; gap: 12px; margin-top: 32px; }
@@ -217,7 +218,6 @@ h2 { font-size: clamp(30px, 7.5vw, 44px); line-height: 1.25; letter-spacing: -0.
   .hero__photo { width: 100%; max-width: 440px; margin: 0 0 0 auto; }
   .card { padding: 36px 30px; }
   .pcard { padding: 36px 32px; }
-  .book { padding: 34px 28px 34px 40px; }
   .hours { padding: 36px 32px; }
 }
 .nw { white-space: nowrap; }
