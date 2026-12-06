@@ -2,10 +2,10 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>정대문 선생 | 목동 고등수학 · 정대문 입시수학연구소</title>
   <meta name="description" content="평범함에서 비범함으로. 기초부터 최상위까지 아우르는 단 하나의 수학. 목동 고등수학 13년차 정대문 선생 — 고1~고3 내신·수능, 정대문 입시수학연구소(PGA NEO).">
-  <meta name="theme-color" content="#5F755F">
+  <meta name="theme-color" content="#3F513F">
   <link rel="canonical" href="https://fullmathdiem.github.io/">
 
   <meta property="og:type" content="website">
@@ -24,207 +24,266 @@
   <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="preload" as="image" href="assets/img/teacher.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/woff2-dynamic-subset/PretendardVariable.subset.90.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/woff2-dynamic-subset/PretendardVariable.subset.91.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/woff2-dynamic-subset/PretendardVariable.subset.89.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/pretendardvariable-dynamic-subset.css">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
 
-  <header class="topbar" id="topbar">
-    <div class="wrap topbar__in">
-      <a class="brand" href="#top" aria-label="정대문 입시수학연구소 처음으로">
-        <img src="assets/img/logo-sage.svg" alt="" width="23" height="29">
-        <span>정대문 입시수학연구소</span>
-      </a>
-      <a class="btn btn--sm btn--primary" href="https://whattime.co.kr/diem/30min" target="_blank" rel="noopener">상담 예약</a>
-    </div>
-  </header>
-
   <main id="main">
-    <!-- HERO -->
+    <!-- 히어로 -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <img class="hero__logo" src="assets/img/logo-sage.svg" alt="정대문 입시수학연구소 로고 — ㅈㄷㅁ 문" width="92" height="116">
-          <p class="eyebrow">목동 고등수학 · 정대문 선생</p>
-          <h1 id="hero-title">평범함에서<br>비범함으로</h1>
-          <p class="hero__sub">기초부터 최상위까지 아우르는<br class="br-m"> 단 하나의 수학</p>
-          <div class="hero__cta">
-            <a class="btn btn--primary" href="https://whattime.co.kr/diem/30min" target="_blank" rel="noopener">상담 예약하기</a>
-            <a class="btn btn--ghost" href="https://open.kakao.com/me/fullmathdiem" target="_blank" rel="noopener">오픈 질문방</a>
-          </div>
-          <ul class="hero__chips" aria-label="수업 요약">
-            <li>고등수학 13년차</li>
-            <li>고1–고3</li>
-            <li>내신 + 수능</li>
-          </ul>
+      <div class="wrap hero__in">
+        <div class="hero__head">
+          <p class="hero__brand">
+            <img src="assets/img/logo-mist.svg" alt="정대문 입시수학연구소 로고 — ㅈㄷㅁ 문" width="28" height="35">
+            <span>정대문 입시수학연구소</span>
+          </p>
+          <a class="hero__tel tlink" href="tel:02-2646-8767">02-2646-8767</a>
         </div>
-        <figure class="hero__photo">
-          <picture>
-            <source srcset="assets/img/teacher.webp" type="image/webp">
-            <img src="assets/img/teacher.jpg" alt="팔짱을 낀 정대문 선생의 프로필 사진" width="650" height="1100" fetchpriority="high">
-          </picture>
-        </figure>
+
+        <div class="hero__copy">
+          <p class="eyebrow">목동 고등수학 · 고1–고3 · 내신 + 수능</p>
+          <h1 id="hero-title">정대문 선생</h1>
+          <p class="hero__slogan">평범함에서 비범함으로</p>
+          <p class="hero__sub">기초부터 최상위까지 아우르는 <span class="nw">단 하나의 수학</span></p>
+          <ul class="hero__facts">
+            <li>광주과학고등학교 조기졸업</li>
+            <li>KAIST 기계공학과 졸업</li>
+            <li>고등수학 강의 13년차</li>
+          </ul>
+          <div class="hero__cta" id="hero-cta">
+            <a class="btn btn--mist" href="https://whattime.co.kr/diem/30min" target="_blank" rel="noopener">상담 예약하기</a>
+            <a class="btn btn--line" href="https://open.kakao.com/me/fullmathdiem" target="_blank" rel="noopener">오픈 질문방</a>
+          </div>
+        </div>
+
+        <div class="door">
+          <div class="door__frame">
+            <picture>
+              <source srcset="assets/img/teacher.webp" type="image/webp">
+              <img src="assets/img/teacher.jpg" alt="팔짱을 낀 정대문 선생의 프로필 사진" width="650" height="1100" fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+          <svg class="door__leaf" viewBox="0 0 100 150" aria-hidden="true" focusable="false">
+            <polygon points="0,57 0,150 -34,142 -34,49"/>
+            <circle cx="-27" cy="104" r="1.4"/>
+          </svg>
+        </div>
       </div>
     </section>
 
     <!-- 약력 -->
-    <section class="section" id="profile" aria-labelledby="profile-title">
-      <div class="wrap">
-        <p class="kicker reveal">Profile</p>
-        <h2 id="profile-title" class="reveal">약력</h2>
-        <div class="profile">
-          <article class="pcard reveal">
-            <h3><span class="pcard__en">Education</span>학력</h3>
-            <ul class="list">
-              <li>광주과학고등학교 조기졸업</li>
-              <li>KAIST 기계공학과 졸업</li>
-            </ul>
-          </article>
-          <article class="pcard reveal">
-            <h3><span class="pcard__en">Teaching</span>강의</h3>
-            <ul class="list">
-              <li><strong>고등수학 강의 13년차</strong></li>
-              <li>내신·수능 3~4등급 → 1등급 최적화 수업<br><span class="muted">실제 등급 상승 사례 다수</span></li>
-              <li>SKPYK, 서울대 치의학과, <span class="nw">충남대 의예과 등</span><br><span class="muted">진학생 다수 지도</span></li>
-            </ul>
-          </article>
+    <section class="sec sec--paper" id="profile" aria-labelledby="profile-title">
+      <div class="wrap profile">
+        <div class="head">
+          <p class="label">약력</p>
+          <h2 id="profile-title">누가 가르치나요?</h2>
         </div>
+        <table class="cv" role="table" aria-labelledby="profile-title">
+          <tbody role="rowgroup">
+            <tr role="row">
+              <th role="rowheader" scope="rowgroup" rowspan="2">학력</th>
+              <td role="cell">광주과학고등학교 조기졸업</td>
+            </tr>
+            <tr role="row">
+              <td role="cell">KAIST 기계공학과 졸업</td>
+            </tr>
+          </tbody>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <th role="rowheader" scope="rowgroup" rowspan="3">강의</th>
+              <td role="cell"><strong>고등수학 강의 13년차</strong></td>
+            </tr>
+            <tr role="row" id="grade-row">
+              <td role="cell">
+                <p class="cv__big">내신·수능 <span class="nw">3~4등급 → <span class="mark">1등급<svg viewBox="0 0 110 63" aria-hidden="true" focusable="false"><path transform="rotate(-3 55 31.5)" d="M21 15C43 3 91 4 102 24c9 18-20 34-51 33C24 56 5 46 6 31 7 15 30 6 54 8"/></svg></span></span> <span class="nw">최적화 수업</span></p>
+                <p class="cv__sub">실제 등급 상승 사례 다수</p>
+              </td>
+            </tr>
+            <tr role="row">
+              <td role="cell">
+                <p>SKPYK, 서울대 치의학과, <span class="nw">충남대 의예과 등</span></p>
+                <p class="cv__sub">진학생 다수 지도</p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
     <!-- 수업 방식 -->
-    <section class="section section--mist" id="method" aria-labelledby="method-title">
+    <section class="sec sec--mist" id="method" aria-labelledby="method-title">
       <div class="wrap">
-        <p class="kicker reveal">How we teach</p>
-        <h2 id="method-title" class="reveal">수업 방식</h2>
-        <p class="lead reveal">관리 및 운영방침, 핵심 세 가지.</p>
-        <ol class="cards">
-          <li class="card reveal">
-            <span class="card__no" aria-hidden="true">01</span>
-            <h3>종합 학습 관리표</h3>
-            <p class="card__tag">너무 많은 알림은 그만!</p>
-            <p>출결, 과제 완성도, 오답률, 테스트 점수가 <strong>종합 학습 관리표</strong>에 실시간으로 기록되며, 링크를 통해 언제든 확인하실 수 있습니다.</p>
+        <div class="head">
+          <p class="label">수업 방식</p>
+          <h2 id="method-title">어떻게 관리하나요?</h2>
+          <p class="lead">관리 및 운영방침, 핵심 세 가지.</p>
+        </div>
+        <ol class="how">
+          <li class="how__one">
+            <div class="jamb">
+              <p class="how__no">하나</p>
+              <h3>종합 학습 관리표</h3>
+              <p class="tag">너무 많은 알림은 그만!</p>
+              <p>출결, 과제 완성도, 오답률, 테스트 점수가 <strong>종합 학습 관리표</strong>에 실시간으로 기록되며, 링크를 통해 언제든 확인하실 수 있습니다.</p>
+            </div>
+            <figure class="mock">
+              <figcaption class="mock__note">예시 화면 · 가상의 학생</figcaption>
+              <div class="mock__ui">
+                <p class="mock__head"><span>종합 학습 관리표</span><span>홍길동 · 예시반</span></p>
+                <table>
+                  <caption class="sr">종합 학습 관리표 예시 화면(가상의 학생)</caption>
+                  <thead>
+                    <tr><th scope="col">주차</th><th scope="col">출결</th><th scope="col">과제 완성도</th><th scope="col">오답률</th><th scope="col">테스트</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th scope="row">1주</th><td>출석</td><td>100%</td><td>20%</td><td>80</td></tr>
+                    <tr><th scope="row">2주</th><td>출석</td><td>90%</td><td>10%</td><td>90</td></tr>
+                    <tr><th scope="row">3주</th><td>지각</td><td>70%</td><td>30%</td><td>70</td></tr>
+                    <tr><th scope="row">4주</th><td>출석</td><td>100%</td><td>15%</td><td>75</td></tr>
+                  </tbody>
+                </table>
+                <p class="mock__lab" id="ox-lab">4주 테스트 · 문항별 정오</p>
+                <ol class="mock__ox" aria-labelledby="ox-lab">
+                  <li class="o"><span aria-hidden="true">O</span><span class="sr">정답</span></li>
+                  <li class="o"><span aria-hidden="true">O</span><span class="sr">정답</span></li>
+                  <li class="o"><span aria-hidden="true">O</span><span class="sr">정답</span></li>
+                  <li class="x"><span aria-hidden="true">X</span><span class="sr">오답</span></li>
+                  <li class="o"><span aria-hidden="true">O</span><span class="sr">정답</span></li>
+                  <li class="o"><span aria-hidden="true">O</span><span class="sr">정답</span></li>
+                  <li class="t"><span aria-hidden="true">△</span><span class="sr">세모</span></li>
+                  <li class="o"><span aria-hidden="true">O</span><span class="sr">정답</span></li>
+                  <li class="o"><span aria-hidden="true">O</span><span class="sr">정답</span></li>
+                  <li class="x"><span aria-hidden="true">X</span><span class="sr">오답</span></li>
+                </ol>
+              </div>
+            </figure>
           </li>
-          <li class="card reveal">
-            <span class="card__no" aria-hidden="true">02</span>
-            <h3>자체 ‘시험기간’을 둔 3회 시험 대비</h3>
-            <p class="card__tag">중간고사 · 기말고사 · FINAL</p>
-            <p>실제 학기 고사 범위로 ‘시험기간’을 따로 두고 대비합니다. 반 평균과 최고점이 함께 기록되며, 개인별 풀이 피드백을 바탕으로 학부모님과 학생에게 개선 방안을 제시하고 이후 보완 여부를 확인합니다.</p>
+          <li class="how__two">
+            <div class="jamb">
+              <p class="how__no">둘</p>
+              <h3>자체 ‘시험기간’을 둔 3회 시험 대비</h3>
+              <p class="tag">중간고사 · 기말고사 · FINAL</p>
+              <p>실제 학기 고사 범위로 ‘시험기간’을 따로 두고 대비합니다. 반 평균과 최고점이 함께 기록되며, 개인별 풀이 피드백을 바탕으로 학부모님과 학생에게 개선 방안을 제시하고 이후 보완 여부를 확인합니다.</p>
+            </div>
           </li>
-          <li class="card reveal">
-            <span class="card__no" aria-hidden="true">03</span>
-            <h3>오답은 학원에서, 복습은 집에서</h3>
-            <p class="card__tag">누적 오답 출제 · 수업영상 복습</p>
-            <p>모든 오답은 개인별로 누적하여 시험에 출제됩니다. 출석한 학생에 한해 수업영상으로 복습할 수 있습니다.</p>
+          <li class="how__three">
+            <div class="jamb">
+              <p class="how__no">셋</p>
+              <h3>오답은 학원에서, 복습은 집에서</h3>
+              <p class="tag">누적 오답 출제 · 수업영상 복습</p>
+              <p>모든 오답은 개인별로 누적하여 시험에 출제됩니다. 출석한 학생에 한해 수업영상으로 복습할 수 있습니다.</p>
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
     <!-- 교재 -->
-    <section class="section" id="books" aria-labelledby="books-title">
+    <section class="sec sec--paper" id="books" aria-labelledby="books-title">
       <div class="wrap">
-        <p class="kicker reveal">Materials</p>
-        <h2 id="books-title" class="reveal">교재</h2>
-        <p class="lead reveal">매주 벼리고, 시험 앞에서 깎아내고, 오답은 끝까지 정리합니다.</p>
+        <div class="head">
+          <p class="label">교재</p>
+          <h2 id="books-title">무엇으로 공부하나요?</h2>
+          <p class="lead">매주 벼리고, 시험 앞에서 깎아내고, 오답은 끝까지 정리합니다.</p>
+        </div>
         <ul class="books">
-          <li class="book reveal">
+          <li class="book">
             <figure class="book__cover">
               <picture>
-                <source srcset="assets/img/book-tempering.webp" type="image/webp">
-                <img src="assets/img/book-tempering.jpg" width="900" height="991" loading="lazy" decoding="async"
+                <source type="image/webp" srcset="assets/img/book-tempering-720.webp 720w, assets/img/book-tempering-1080.webp 1080w" sizes="(min-width:1024px) 357px, (min-width:768px) calc(50vw - 50px), calc(100vw - 48px)">
+                <img src="assets/img/book-tempering-720.jpg" srcset="assets/img/book-tempering-720.jpg 720w, assets/img/book-tempering-1080.jpg 1080w" sizes="(min-width:1024px) 357px, (min-width:768px) calc(50vw - 50px), calc(100vw - 48px)" width="720" height="540" loading="lazy" decoding="async"
                      alt="주간지 ‘벼려내기 ;TEMPERING’ 표지 세 권. Weekly Drilling, Week.0·Week.1 주차 표지와 해설지 표지, 망치로 쇠를 벼리는 사진">
               </picture>
             </figure>
-            <div class="book__body">
-              <p class="book__type">Weekly Drilling · 주간지</p>
-              <h3 class="book__name">벼려내기 <span>;TEMPERING</span></h3>
+            <div class="jamb">
+              <p class="tag">Weekly Drilling · 주간지</p>
+              <h3>벼려내기 <span class="en">;TEMPERING</span></h3>
               <p>매주 배운 개념과 유형을 반복 훈련하는 주간 학습지입니다. Week.0, Week.1… 주차별로 나오며 해설지가 함께 제공됩니다.</p>
-              <p class="book__motto">쇠를 벼리듯, 매주 실력을 단단하게.</p>
+              <p class="motto">쇠를 벼리듯, 매주 실력을 단단하게.</p>
             </div>
           </li>
-          <li class="book reveal">
+          <li class="book">
             <figure class="book__cover">
               <picture>
-                <source srcset="assets/img/book-sharpening.webp" type="image/webp">
-                <img src="assets/img/book-sharpening.jpg" width="900" height="991" loading="lazy" decoding="async"
+                <source type="image/webp" srcset="assets/img/book-sharpening-720.webp 720w, assets/img/book-sharpening-1080.webp 1080w" sizes="(min-width:1024px) 357px, (min-width:768px) calc(50vw - 50px), calc(100vw - 48px)">
+                <img src="assets/img/book-sharpening-720.jpg" srcset="assets/img/book-sharpening-720.jpg 720w, assets/img/book-sharpening-1080.jpg 1080w" sizes="(min-width:1024px) 357px, (min-width:768px) calc(50vw - 50px), calc(100vw - 48px)" width="720" height="540" loading="lazy" decoding="async"
                      alt="시험 대비 오답학습지 ‘깎아내기 ;SHARPENING’ 표지 세 권. Error Log, 중간고사용·기말고사용 표지와 해설지 표지, 연필을 깎는 사진">
               </picture>
             </figure>
-            <div class="book__body">
-              <p class="book__type">Error Log · 시험 대비 오답학습지</p>
-              <h3 class="book__name">깎아내기 <span>;SHARPENING</span></h3>
-              <p>4주 단위로 쌓인 개인별 오답을 모아 중간고사·기말고사 직전에 다시 풉니다. 해설이 포함되어 있습니다.</p>
-              <p class="book__motto">연필을 깎듯, 약점을 다듬어 시험장으로.</p>
+            <div class="jamb">
+              <p class="tag">Error Log · 시험 대비 오답학습지</p>
+              <h3>깎아내기 <span class="en">;SHARPENING</span></h3>
+              <p>4주 단위로 쌓인 개인별 오답을 모아 <span class="nw">중간고사·기말고사</span> 직전에 다시 풉니다. 해설이 포함되어 있습니다.</p>
+              <p class="motto">연필을 깎듯, 약점을 다듬어 시험장으로.</p>
             </div>
           </li>
-          <li class="book reveal">
+          <li class="book">
             <figure class="book__cover">
               <picture>
-                <source srcset="assets/img/book-wrongnote.webp" type="image/webp">
-                <img src="assets/img/book-wrongnote.jpg" width="900" height="991" loading="lazy" decoding="async"
+                <source type="image/webp" srcset="assets/img/book-wrongnote-720.webp 720w, assets/img/book-wrongnote-1080.webp 1080w" sizes="(min-width:1024px) 357px, (min-width:768px) calc(50vw - 50px), calc(100vw - 48px)">
+                <img src="assets/img/book-wrongnote-720.jpg" srcset="assets/img/book-wrongnote-720.jpg 720w, assets/img/book-wrongnote-1080.jpg 1080w" sizes="(min-width:1024px) 357px, (min-width:768px) calc(50vw - 50px), calc(100vw - 48px)" width="720" height="540" loading="lazy" decoding="async"
                      alt="주교재 오답노트 표지 세 권. ‘정석 기본편’, ‘개념쎈’ 등 반별 주교재 이름이 적힌 흰 표지">
               </picture>
             </figure>
-            <div class="book__body">
-              <p class="book__type">반별 주교재 · 오답노트</p>
-              <h3 class="book__name">주교재 오답노트</h3>
+            <div class="jamb">
+              <p class="tag">반별 주교재 · 오답노트</p>
+              <h3>주교재 오답노트</h3>
               <p>반의 주교재(예: 정석 기본편, 개념쎈)에서 틀린 문제를 단원별로 정리하는 노트입니다.</p>
-              <p class="book__motto">오답은 학원에서 마무리.</p>
+              <p class="motto">오답은 학원에서 마무리.</p>
             </div>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- 대상·지역 -->
-    <section class="section section--ink" id="target" aria-labelledby="target-title">
-      <div class="wrap">
-        <p class="kicker kicker--light reveal">Who &amp; Where</p>
-        <h2 id="target-title" class="reveal">대상 · 지역</h2>
-        <dl class="facts">
-          <div class="fact reveal">
-            <dt>지역</dt>
-            <dd>서울 목동</dd>
-          </div>
-          <div class="fact reveal">
-            <dt>대상</dt>
-            <dd>고1 – 고3</dd>
-          </div>
-          <div class="fact reveal">
-            <dt>과정</dt>
-            <dd>내신 + 수능</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
+    <!-- 상담 -->
+    <section class="sec sec--deep" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact">
+        <div class="head">
+          <p class="label">수업 및 상담 문의</p>
+          <h2 id="contact-title">언제, 어떻게 상담하나요?</h2>
+        </div>
 
-    <!-- 상담/연락 -->
-    <section class="section" id="contact" aria-labelledby="contact-title">
-      <div class="wrap">
-        <p class="kicker reveal">Contact</p>
-        <h2 id="contact-title" class="reveal">수업 및 상담 문의</h2>
-        <div class="contact">
-          <div class="hours reveal">
-            <h3>상담 시간</h3>
-            <p class="hours__days">월 – 금</p>
-            <p class="hours__time">14:00 – 16:00</p>
-            <p class="hours__time">22:00 – 23:00</p>
-            <a class="btn btn--primary btn--block" href="https://whattime.co.kr/diem/30min" target="_blank" rel="noopener">상담 예약하기</a>
+        <div class="contact__when">
+          <h3 class="dlabel">상담 시간</h3>
+          <p class="contact__days">월 – 금</p>
+          <p class="contact__time">14:00 – 16:00</p>
+          <p class="contact__time">22:00 – 23:00</p>
+
+          <div class="contact__tel">
+            <h3 class="dlabel">학원 입반 문의</h3>
+            <a class="tel" href="tel:02-2646-8767">02-2646-8767</a>
           </div>
-          <ul class="links">
-            <li class="reveal"><a class="link" href="https://open.kakao.com/me/fullmathdiem" target="_blank" rel="noopener">
-              <span class="link__t">오픈 질문방</span><span class="link__d">카카오톡 오픈채팅</span><span class="link__ar" aria-hidden="true">→</span></a></li>
-            <li class="reveal"><a class="link" href="tel:02-2646-8767">
-              <span class="link__t">학원 입반 문의</span><span class="link__d">02-2646-8767</span><span class="link__ar" aria-hidden="true">→</span></a></li>
-            <li class="reveal"><a class="link" href="https://naver.me/xyTSu8xN" target="_blank" rel="noopener">
-              <span class="link__t">찾아오시는 길</span><span class="link__d">네이버 지도</span><span class="link__ar" aria-hidden="true">→</span></a></li>
-            <li class="reveal"><a class="link" href="https://blog.naver.com/PostList.naver?blogId=pga_neo" target="_blank" rel="noopener">
-              <span class="link__t">PGA NEO 블로그</span><span class="link__d">네이버 블로그</span><span class="link__ar" aria-hidden="true">→</span></a></li>
+        </div>
+
+        <div class="contact__how">
+          <div class="contact__btns" id="contact-cta">
+            <a class="btn btn--mist" href="https://whattime.co.kr/diem/30min" target="_blank" rel="noopener">상담 예약하기</a>
+            <a class="btn btn--line" href="https://open.kakao.com/me/fullmathdiem" target="_blank" rel="noopener">오픈 질문방</a>
+            <p class="contact__note">카카오톡 오픈채팅</p>
+          </div>
+          <dl class="facts">
+            <div><dt>지역</dt><dd>서울 목동</dd></div>
+            <div><dt>대상</dt><dd>고1 – 고3</dd></div>
+            <div><dt>과정</dt><dd>내신 + 수능</dd></div>
+          </dl>
+          <ul class="rows">
+            <li><a href="https://naver.me/xyTSu8xN" target="_blank" rel="noopener"><span class="rows__t">찾아오시는 길</span><span class="rows__d">네이버 지도</span><span class="rows__ar" aria-hidden="true">→</span></a></li>
+            <li><a href="https://blog.naver.com/PostList.naver?blogId=pga_neo" target="_blank" rel="noopener"><span class="rows__t">PGA NEO 블로그</span><span class="rows__d">네이버 블로그</span><span class="rows__ar" aria-hidden="true">→</span></a></li>
           </ul>
         </div>
+
+        <svg class="contact__door" viewBox="0 0 100 150" aria-hidden="true" focusable="false">
+          <path d="M0 150V50a50 50 0 0 1 100 0v100"/>
+          <polygon points="0,57 0,150 -50,138 -50,45"/>
+          <circle cx="-40" cy="100" r="1.4"/>
+        </svg>
       </div>
     </section>
   </main>
@@ -240,22 +299,56 @@
     </div>
   </footer>
 
+  <!-- 고정 바: 폰·태블릿은 하단, 1024px 이상은 상단 -->
+  <div class="bar" id="bar" inert>
+    <div class="bar__in">
+      <a class="bar__brand" href="#top" aria-label="정대문 입시수학연구소 처음으로">
+        <img src="assets/img/logo-sage.svg" alt="" width="23" height="29">
+        <span>정대문 입시수학연구소</span>
+      </a>
+      <a class="btn bar__tel" href="tel:02-2646-8767" aria-label="학원 입반 문의 전화 02-2646-8767"><span class="bar__m">전화 문의</span><span class="bar__d">02-2646-8767</span></a>
+      <a class="btn btn--sage" href="https://whattime.co.kr/diem/30min" target="_blank" rel="noopener">상담 예약</a>
+    </div>
+  </div>
+
   <script>
     (function () {
-      var bar = document.getElementById('topbar');
-      var hero = document.querySelector('.hero__cta');
-      if ('IntersectionObserver' in window) {
-        new IntersectionObserver(function (e) {
-          bar.classList.toggle('is-on', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
-        }).observe(hero);
-        var io = new IntersectionObserver(function (es) {
-          es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } });
-        }, { rootMargin: '0px 0px -8% 0px' });
-        document.documentElement.classList.add('js');
-        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-      } else {
-        bar.classList.add('is-on');
-      }
+      var d = document;
+      if (!('IntersectionObserver' in window)) return;
+      d.documentElement.classList.add('js');
+
+      /* 1. 고정 바: 히어로 CTA가 위로 사라진 뒤 ~ 상담 버튼 묶음이 보이기 전까지만 */
+      var bar = d.getElementById('bar'), a = d.getElementById('hero-cta'), b = d.getElementById('contact-cta');
+      var past = false, reached = false;
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.target === a) past = !e.isIntersecting && e.boundingClientRect.bottom <= 0;
+          else reached = e.isIntersecting || e.boundingClientRect.top < 0;
+        });
+        var on = past && !reached;
+        bar.classList.toggle('is-on', on);
+        bar.inert = !on;
+      });
+      io.observe(a); io.observe(b);
+
+      /* 2. 채점 동그라미: 1회만 그리기 */
+      var svg = d.querySelector('.mark svg'), row = d.getElementById('grade-row');
+      if (!svg || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var p = svg.querySelector('path');
+      p.style.opacity = 0;
+      var once = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return;
+        once.disconnect();
+        var len = Math.ceil(p.getTotalLength() * svg.getBoundingClientRect().width / 110) + 4;
+        p.style.strokeDasharray = len;
+        p.style.strokeDashoffset = len;
+        p.getBoundingClientRect();
+        p.style.opacity = 1;
+        p.style.transition = 'stroke-dashoffset .7s cubic-bezier(.65,0,.35,1) .2s';
+        p.style.strokeDashoffset = 0;
+        p.addEventListener('transitionend', function () { p.removeAttribute('style'); });
+      }, { threshold: 0.6 });
+      once.observe(row);
     })();
   </script>
 </body>
