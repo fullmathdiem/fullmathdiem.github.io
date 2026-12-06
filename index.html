@@ -24,7 +24,7 @@
   <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-  <link rel="preload" as="image" href="assets/img/teacher.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/teacher.webp" imagesrcset="assets/img/teacher.webp 650w, assets/img/teacher-1300.webp 1300w" imagesizes="(min-width: 1024px) 453px, 70vw" type="image/webp" fetchpriority="high">
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/woff2-dynamic-subset/PretendardVariable.subset.90.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/woff2-dynamic-subset/PretendardVariable.subset.91.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/woff2-dynamic-subset/PretendardVariable.subset.89.woff2" crossorigin>
@@ -65,8 +65,8 @@
         <div class="door">
           <div class="door__frame">
             <picture>
-              <source srcset="assets/img/teacher.webp" type="image/webp">
-              <img src="assets/img/teacher.jpg" alt="팔짱을 낀 정대문 선생의 프로필 사진" width="650" height="1100" fetchpriority="high" decoding="async">
+              <source srcset="assets/img/teacher.webp 650w, assets/img/teacher-1300.webp 1300w" sizes="(min-width: 1024px) 453px, 70vw" type="image/webp">
+              <img src="assets/img/teacher.jpg" srcset="assets/img/teacher.jpg 650w, assets/img/teacher-1300.jpg 1300w" sizes="(min-width: 1024px) 453px, 70vw" alt="팔짱을 낀 정대문 선생의 프로필 사진" width="650" height="1100" fetchpriority="high" decoding="async">
             </picture>
           </div>
           <svg class="door__leaf" viewBox="0 0 100 150" aria-hidden="true" focusable="false">
